@@ -1,0 +1,4 @@
+Based on the Vulkan Starter App by vladeemerr (Apache-2.0):
+https://github.com/vladeemerr/vulkan-starter-app
+Adapted from the user-provided Cube lab sources for variant 7 (Torus).
+Third-party libraries are downloaded by CMake and retain their own licenses.
